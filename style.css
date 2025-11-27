@@ -1,0 +1,145 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  height: 100vh;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+
+/* Sidebar */
+.sidebar {
+  width: 80px;
+  background-color: #1e1e2f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+}
+
+
+.sidebar .icon {
+  width: 40px;
+  height: 40px;
+  margin: 15px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #2e2e3f;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 20px;
+}
+
+
+.sidebar .icon:hover {
+  background-color: #3e3e5f;
+}
+
+
+/* Área principal (fila de atendimento) */
+.main {
+  flex: 1;
+  padding: 20px;
+  background-color: #fff;
+  overflow-y: auto;
+}
+
+
+.main h2 {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+
+.queue {
+  list-style: none;
+}
+
+
+.queue li {
+  background: #f9f9f9;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  transition: transform 0.2s;
+}
+
+
+.queue li:hover {
+  transform: scale(1.02);
+  background: #eef2f5;
+}
+
+
+/* Caixa de conversa */
+.chat-box {
+  width: 400px;
+  background: #fff;
+  border-left: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+.message {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 6px;
+  max-width: 80%;
+}
+
+
+.message.cliente {
+  background-color: #e0f7fa;
+  align-self: flex-start;
+}
+
+
+.message.atendente {
+  background-color: #c8e6c9;
+  align-self: flex-end;
+}
+
+
+/* Área de entrada */
+.input-area {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+}
+
+
+.input-area input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+
+.input-area button {
+  margin-left: 10px;
+  padding: 8px 12px;
+  background: #1e88e5;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+.input-area button:hover {
+  background: #1565c0;
+}
